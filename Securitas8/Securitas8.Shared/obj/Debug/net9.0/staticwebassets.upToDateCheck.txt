@@ -1,0 +1,13 @@
+wwwroot\app.css
+wwwroot\bootstrap\bootstrap.min.css
+wwwroot\bootstrap\bootstrap.min.css.map
+wwwroot\favicon.png
+wwwroot\Images\cpplus_4mp_bullet.jpg
+wwwroot\Images\cpplus_ptz.jpg
+wwwroot\Images\dahua_5mp_ir.jpg
+wwwroot\Images\hikvision_2mp_dome.jpg
+wwwroot\Images\hikvision_8mp_4k.jpg
+wwwroot\Images\imou_wifi.jpg
+C:\Users\ASHALATHA\source\repos\Securitas8\Securitas8\Securitas8.Shared\wwwroot\bootstrap\bootstrap.min.css.map
+C:\Users\ASHALATHA\source\repos\Securitas8\Securitas8\Securitas8.Shared\wwwroot\bootstrap\bootstrap.min.css
+C:\Users\ASHALATHA\source\repos\Securitas8\Securitas8\Securitas8.Shared\wwwroot\app.css

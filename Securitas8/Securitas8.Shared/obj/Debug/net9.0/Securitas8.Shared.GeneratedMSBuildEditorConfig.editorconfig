@@ -1,0 +1,65 @@
+is_global = true
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows,browser
+build_property.RootNamespace = Securitas8.Shared
+build_property.RootNamespace = Securitas8.Shared
+build_property.ProjectDir = C:\Users\ASHALATHA\source\repos\Securitas8\Securitas8\Securitas8.Shared\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\ASHALATHA\source\repos\Securitas8\Securitas8\Securitas8.Shared
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/ASHALATHA/source/repos/Securitas8/Securitas8/Securitas8.Shared/Pages/AddProducts.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWRkUHJvZHVjdHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASHALATHA/source/repos/Securitas8/Securitas8/Securitas8.Shared/Pages/CreateOrder.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ3JlYXRlT3JkZXIucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASHALATHA/source/repos/Securitas8/Securitas8/Securitas8.Shared/Pages/CustomerInfo.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ3VzdG9tZXJJbmZvLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASHALATHA/source/repos/Securitas8/Securitas8/Securitas8.Shared/Pages/LanguageSwitcher.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTGFuZ3VhZ2VTd2l0Y2hlci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASHALATHA/source/repos/Securitas8/Securitas8/Securitas8.Shared/Pages/OrdersDashboard.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcT3JkZXJzRGFzaGJvYXJkLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASHALATHA/source/repos/Securitas8/Securitas8/Securitas8.Shared/Pages/OrderSummary.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcT3JkZXJTdW1tYXJ5LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASHALATHA/source/repos/Securitas8/Securitas8/Securitas8.Shared/Pages/Stepper.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3RlcHBlci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASHALATHA/source/repos/Securitas8/Securitas8/Securitas8.Shared/Routes.razor]
+build_metadata.AdditionalFiles.TargetPath = Um91dGVzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASHALATHA/source/repos/Securitas8/Securitas8/Securitas8.Shared/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = X0ltcG9ydHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASHALATHA/source/repos/Securitas8/Securitas8/Securitas8.Shared/Layout/MainLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XE1haW5MYXlvdXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-m2fdk6w7mb
+
+[C:/Users/ASHALATHA/source/repos/Securitas8/Securitas8/Securitas8.Shared/Layout/NavMenu.razor]
+build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XE5hdk1lbnUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-ckv56os0kv

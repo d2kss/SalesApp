@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Remove="wwwroot\Localization\en.json" />
+    <Content Remove="wwwroot\Localization\fr.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="wwwroot\Localization\en.json" />
+    <EmbeddedResource Include="wwwroot\Localization\fr.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Securitas8.Shared\Securitas8.Shared.csproj" />
+  </ItemGroup>
+
+</Project>

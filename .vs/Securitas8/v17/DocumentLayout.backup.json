@@ -1,0 +1,453 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|c:\\users\\ashalatha\\source\\repos\\securitas8\\securitas8\\securitas8.shared\\services\\localizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|solutionrelative:securitas8\\securitas8.shared\\services\\localizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|c:\\users\\ashalatha\\source\\repos\\securitas8\\securitas8\\securitas8.shared\\pages\\ordersummary.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|solutionrelative:securitas8\\securitas8.shared\\pages\\ordersummary.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|c:\\users\\ashalatha\\source\\repos\\securitas8\\securitas8\\securitas8.shared\\services\\orderworkflowstateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|solutionrelative:securitas8\\securitas8.shared\\services\\orderworkflowstateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|c:\\users\\ashalatha\\source\\repos\\securitas8\\securitas8\\securitas8.shared\\pages\\addproducts.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|solutionrelative:securitas8\\securitas8.shared\\pages\\addproducts.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|c:\\users\\ashalatha\\source\\repos\\securitas8\\securitas8\\securitas8.shared\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|solutionrelative:securitas8\\securitas8.shared\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{056D84A6-A431-44C8-92DF-195E2D07458A}|Securitas8\\Securitas8\\Securitas8.csproj|c:\\users\\ashalatha\\source\\repos\\securitas8\\securitas8\\securitas8\\services\\mauilocalizationloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{056D84A6-A431-44C8-92DF-195E2D07458A}|Securitas8\\Securitas8\\Securitas8.csproj|solutionrelative:securitas8\\securitas8\\services\\mauilocalizationloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|c:\\users\\ashalatha\\source\\repos\\securitas8\\securitas8\\securitas8.shared\\models\\addonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|solutionrelative:securitas8\\securitas8.shared\\models\\addonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|c:\\users\\ashalatha\\source\\repos\\securitas8\\securitas8\\securitas8.shared\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|solutionrelative:securitas8\\securitas8.shared\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{056D84A6-A431-44C8-92DF-195E2D07458A}|Securitas8\\Securitas8\\Securitas8.csproj|c:\\users\\ashalatha\\source\\repos\\securitas8\\securitas8\\securitas8\\resources\\raw\\localization\\en.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{056D84A6-A431-44C8-92DF-195E2D07458A}|Securitas8\\Securitas8\\Securitas8.csproj|solutionrelative:securitas8\\securitas8\\resources\\raw\\localization\\en.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6098E6C5-61EE-433B-A06B-E2F2EAE9D924}|Securitas8\\Securitas8.Web\\Securitas8.Web.csproj|c:\\users\\ashalatha\\source\\repos\\securitas8\\securitas8\\securitas8.web\\wwwroot\\localization\\en.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6098E6C5-61EE-433B-A06B-E2F2EAE9D924}|Securitas8\\Securitas8.Web\\Securitas8.Web.csproj|solutionrelative:securitas8\\securitas8.web\\wwwroot\\localization\\en.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|c:\\users\\ashalatha\\source\\repos\\securitas8\\securitas8\\securitas8.shared\\localization\\en.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|solutionrelative:securitas8\\securitas8.shared\\localization\\en.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6098E6C5-61EE-433B-A06B-E2F2EAE9D924}|Securitas8\\Securitas8.Web\\Securitas8.Web.csproj|c:\\users\\ashalatha\\source\\repos\\securitas8\\securitas8\\securitas8.web\\wwwroot\\localization\\fr.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6098E6C5-61EE-433B-A06B-E2F2EAE9D924}|Securitas8\\Securitas8.Web\\Securitas8.Web.csproj|solutionrelative:securitas8\\securitas8.web\\wwwroot\\localization\\fr.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{056D84A6-A431-44C8-92DF-195E2D07458A}|Securitas8\\Securitas8\\Securitas8.csproj|c:\\users\\ashalatha\\source\\repos\\securitas8\\securitas8\\securitas8\\resources\\raw\\localization\\fr.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{056D84A6-A431-44C8-92DF-195E2D07458A}|Securitas8\\Securitas8\\Securitas8.csproj|solutionrelative:securitas8\\securitas8\\resources\\raw\\localization\\fr.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|c:\\users\\ashalatha\\source\\repos\\securitas8\\securitas8\\securitas8.shared\\localization\\fr.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|solutionrelative:securitas8\\securitas8.shared\\localization\\fr.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|c:\\users\\ashalatha\\source\\repos\\securitas8\\securitas8\\securitas8.shared\\pages\\customerinfo.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|solutionrelative:securitas8\\securitas8.shared\\pages\\customerinfo.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|c:\\users\\ashalatha\\source\\repos\\securitas8\\securitas8\\securitas8.shared\\models\\countryprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|solutionrelative:securitas8\\securitas8.shared\\models\\countryprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|c:\\users\\ashalatha\\source\\repos\\securitas8\\securitas8\\securitas8.shared\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|solutionrelative:securitas8\\securitas8.shared\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|c:\\users\\ashalatha\\source\\repos\\securitas8\\securitas8\\securitas8.shared\\pages\\languageswitcher.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|solutionrelative:securitas8\\securitas8.shared\\pages\\languageswitcher.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|c:\\users\\ashalatha\\source\\repos\\securitas8\\securitas8\\securitas8.shared\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|solutionrelative:securitas8\\securitas8.shared\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|c:\\users\\ashalatha\\source\\repos\\securitas8\\securitas8\\securitas8.shared\\services\\ilocalizationloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|solutionrelative:securitas8\\securitas8.shared\\services\\ilocalizationloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6098E6C5-61EE-433B-A06B-E2F2EAE9D924}|Securitas8\\Securitas8.Web\\Securitas8.Web.csproj|c:\\users\\ashalatha\\source\\repos\\securitas8\\securitas8\\securitas8.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6098E6C5-61EE-433B-A06B-E2F2EAE9D924}|Securitas8\\Securitas8.Web\\Securitas8.Web.csproj|solutionrelative:securitas8\\securitas8.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{056D84A6-A431-44C8-92DF-195E2D07458A}|Securitas8\\Securitas8\\Securitas8.csproj|c:\\users\\ashalatha\\source\\repos\\securitas8\\securitas8\\securitas8\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{056D84A6-A431-44C8-92DF-195E2D07458A}|Securitas8\\Securitas8\\Securitas8.csproj|solutionrelative:securitas8\\securitas8\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6098E6C5-61EE-433B-A06B-E2F2EAE9D924}|Securitas8\\Securitas8.Web\\Securitas8.Web.csproj|c:\\users\\ashalatha\\source\\repos\\securitas8\\securitas8\\securitas8.web\\services\\weblocalizationloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6098E6C5-61EE-433B-A06B-E2F2EAE9D924}|Securitas8\\Securitas8.Web\\Securitas8.Web.csproj|solutionrelative:securitas8\\securitas8.web\\services\\weblocalizationloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6098E6C5-61EE-433B-A06B-E2F2EAE9D924}|Securitas8\\Securitas8.Web\\Securitas8.Web.csproj|c:\\users\\ashalatha\\source\\repos\\securitas8\\securitas8\\securitas8.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6098E6C5-61EE-433B-A06B-E2F2EAE9D924}|Securitas8\\Securitas8.Web\\Securitas8.Web.csproj|solutionrelative:securitas8\\securitas8.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|c:\\users\\ashalatha\\source\\repos\\securitas8\\securitas8\\securitas8.shared\\pages\\createorder.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D685757-CAC7-43E4-933E-EAB77004712E}|Securitas8\\Securitas8.Shared\\Securitas8.Shared.csproj|solutionrelative:securitas8\\securitas8.shared\\pages\\createorder.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Securitas8\\Securitas8.Shared\\Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Models\\OrderItem.cs",
+              "RelativeToolTip": "Securitas8\\Securitas8.Shared\\Models\\OrderItem.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAACEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T05:51:47.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "WebLocalizationLoader.cs",
+              "DocumentMoniker": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Web\\Services\\WebLocalizationLoader.cs",
+              "RelativeDocumentMoniker": "Securitas8\\Securitas8.Web\\Services\\WebLocalizationLoader.cs",
+              "ToolTip": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Web\\Services\\WebLocalizationLoader.cs",
+              "RelativeToolTip": "Securitas8\\Securitas8.Web\\Services\\WebLocalizationLoader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T09:40:42.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "fr.json",
+              "DocumentMoniker": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Localization\\fr.json",
+              "RelativeDocumentMoniker": "Securitas8\\Securitas8.Shared\\Localization\\fr.json",
+              "ToolTip": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Localization\\fr.json",
+              "RelativeToolTip": "Securitas8\\Securitas8.Shared\\Localization\\fr.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-28T09:23:06.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "fr.json",
+              "DocumentMoniker": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8\\Resources\\Raw\\Localization\\fr.json",
+              "RelativeDocumentMoniker": "Securitas8\\Securitas8\\Resources\\Raw\\Localization\\fr.json",
+              "ToolTip": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8\\Resources\\Raw\\Localization\\fr.json",
+              "RelativeToolTip": "Securitas8\\Securitas8\\Resources\\Raw\\Localization\\fr.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-28T17:45:28.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "fr.json",
+              "DocumentMoniker": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Web\\wwwroot\\Localization\\fr.json",
+              "RelativeDocumentMoniker": "Securitas8\\Securitas8.Web\\wwwroot\\Localization\\fr.json",
+              "ToolTip": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Web\\wwwroot\\Localization\\fr.json",
+              "RelativeToolTip": "Securitas8\\Securitas8.Web\\wwwroot\\Localization\\fr.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-28T17:35:38.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "en.json",
+              "DocumentMoniker": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Web\\wwwroot\\Localization\\en.json",
+              "RelativeDocumentMoniker": "Securitas8\\Securitas8.Web\\wwwroot\\Localization\\en.json",
+              "ToolTip": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Web\\wwwroot\\Localization\\en.json",
+              "RelativeToolTip": "Securitas8\\Securitas8.Web\\wwwroot\\Localization\\en.json",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAwwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-29T03:49:18.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "en.json",
+              "DocumentMoniker": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8\\Resources\\Raw\\Localization\\en.json",
+              "RelativeDocumentMoniker": "Securitas8\\Securitas8\\Resources\\Raw\\Localization\\en.json",
+              "ToolTip": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8\\Resources\\Raw\\Localization\\en.json",
+              "RelativeToolTip": "Securitas8\\Securitas8\\Resources\\Raw\\Localization\\en.json",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAIwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-28T11:02:38.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddOnService.cs",
+              "DocumentMoniker": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Models\\AddOnService.cs",
+              "RelativeDocumentMoniker": "Securitas8\\Securitas8.Shared\\Models\\AddOnService.cs",
+              "ToolTip": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Models\\AddOnService.cs",
+              "RelativeToolTip": "Securitas8\\Securitas8.Shared\\Models\\AddOnService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T05:51:07.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderWorkflowStateService.cs",
+              "DocumentMoniker": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Services\\OrderWorkflowStateService.cs",
+              "RelativeDocumentMoniker": "Securitas8\\Securitas8.Shared\\Services\\OrderWorkflowStateService.cs",
+              "ToolTip": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Services\\OrderWorkflowStateService.cs",
+              "RelativeToolTip": "Securitas8\\Securitas8.Shared\\Services\\OrderWorkflowStateService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T05:18:31.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddProducts.razor",
+              "DocumentMoniker": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Pages\\AddProducts.razor",
+              "RelativeDocumentMoniker": "Securitas8\\Securitas8.Shared\\Pages\\AddProducts.razor",
+              "ToolTip": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Pages\\AddProducts.razor",
+              "RelativeToolTip": "Securitas8\\Securitas8.Shared\\Pages\\AddProducts.razor",
+              "ViewState": "AgIAAAYCAAAAAAAAAAAAABICAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T03:24:00.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderSummary.razor",
+              "DocumentMoniker": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Pages\\OrderSummary.razor",
+              "RelativeDocumentMoniker": "Securitas8\\Securitas8.Shared\\Pages\\OrderSummary.razor",
+              "ToolTip": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Pages\\OrderSummary.razor",
+              "RelativeToolTip": "Securitas8\\Securitas8.Shared\\Pages\\OrderSummary.razor",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAQwHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T03:24:04.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LocalizationService.cs",
+              "DocumentMoniker": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Services\\LocalizationService.cs",
+              "RelativeDocumentMoniker": "Securitas8\\Securitas8.Shared\\Services\\LocalizationService.cs",
+              "ToolTip": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Services\\LocalizationService.cs",
+              "RelativeToolTip": "Securitas8\\Securitas8.Shared\\Services\\LocalizationService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAuwD8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T09:23:28.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MauiLocalizationLoader.cs",
+              "DocumentMoniker": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8\\Services\\MauiLocalizationLoader.cs",
+              "RelativeDocumentMoniker": "Securitas8\\Securitas8\\Services\\MauiLocalizationLoader.cs",
+              "ToolTip": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8\\Services\\MauiLocalizationLoader.cs",
+              "RelativeToolTip": "Securitas8\\Securitas8\\Services\\MauiLocalizationLoader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T09:39:18.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Securitas8\\Securitas8.Shared\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Models\\Order.cs",
+              "RelativeToolTip": "Securitas8\\Securitas8.Shared\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T05:52:17.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "en.json",
+              "DocumentMoniker": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Localization\\en.json",
+              "RelativeDocumentMoniker": "Securitas8\\Securitas8.Shared\\Localization\\en.json",
+              "ToolTip": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Localization\\en.json",
+              "RelativeToolTip": "Securitas8\\Securitas8.Shared\\Localization\\en.json",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAwwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-28T09:22:42.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "Securitas8\\Securitas8.Shared\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "Securitas8\\Securitas8.Shared\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T09:25:42.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Web\\Program.cs",
+              "RelativeDocumentMoniker": "Securitas8\\Securitas8.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Web\\Program.cs",
+              "RelativeToolTip": "Securitas8\\Securitas8.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T09:25:05.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CustomerInfo.razor",
+              "DocumentMoniker": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Pages\\CustomerInfo.razor",
+              "RelativeDocumentMoniker": "Securitas8\\Securitas8.Shared\\Pages\\CustomerInfo.razor",
+              "ToolTip": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Pages\\CustomerInfo.razor",
+              "RelativeToolTip": "Securitas8\\Securitas8.Shared\\Pages\\CustomerInfo.razor",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAQwG8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T03:24:03.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CountryProvider.cs",
+              "DocumentMoniker": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Models\\CountryProvider.cs",
+              "RelativeDocumentMoniker": "Securitas8\\Securitas8.Shared\\Models\\CountryProvider.cs",
+              "ToolTip": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Models\\CountryProvider.cs",
+              "RelativeToolTip": "Securitas8\\Securitas8.Shared\\Models\\CountryProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T03:46:15.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Securitas8\\Securitas8.Shared\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Models\\Customer.cs",
+              "RelativeToolTip": "Securitas8\\Securitas8.Shared\\Models\\Customer.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T03:22:19.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LanguageSwitcher.razor",
+              "DocumentMoniker": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Pages\\LanguageSwitcher.razor",
+              "RelativeDocumentMoniker": "Securitas8\\Securitas8.Shared\\Pages\\LanguageSwitcher.razor",
+              "ToolTip": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Pages\\LanguageSwitcher.razor",
+              "RelativeToolTip": "Securitas8\\Securitas8.Shared\\Pages\\LanguageSwitcher.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T09:23:45.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "Securitas8\\Securitas8\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8\\MauiProgram.cs",
+              "RelativeToolTip": "Securitas8\\Securitas8\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T09:25:24.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ILocalizationLoader.cs",
+              "DocumentMoniker": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Services\\ILocalizationLoader.cs",
+              "RelativeDocumentMoniker": "Securitas8\\Securitas8.Shared\\Services\\ILocalizationLoader.cs",
+              "ToolTip": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Services\\ILocalizationLoader.cs",
+              "RelativeToolTip": "Securitas8\\Securitas8.Shared\\Services\\ILocalizationLoader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T09:37:47.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Web\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Securitas8\\Securitas8.Web\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Web\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Securitas8\\Securitas8.Web\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-28T09:56:13.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CreateOrder.razor",
+              "DocumentMoniker": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Pages\\CreateOrder.razor",
+              "RelativeDocumentMoniker": "Securitas8\\Securitas8.Shared\\Pages\\CreateOrder.razor",
+              "ToolTip": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\Pages\\CreateOrder.razor",
+              "RelativeToolTip": "Securitas8\\Securitas8.Shared\\Pages\\CreateOrder.razor",
+              "ViewState": "AgIAAFMBAAAAAAAAAAAAAGEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T03:24:02.145Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

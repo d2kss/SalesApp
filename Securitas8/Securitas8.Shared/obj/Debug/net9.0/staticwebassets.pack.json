@@ -1,0 +1,69 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\Securitas8.Shared.bundle.scp.css",
+      "PackagePath": "staticwebassets\\Securitas8.Shared.sovi8oskpz.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\wwwroot\\Images\\cpplus_4mp_bullet.jpg",
+      "PackagePath": "staticwebassets\\Images\\cpplus_4mp_bullet.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\wwwroot\\Images\\cpplus_ptz.jpg",
+      "PackagePath": "staticwebassets\\Images\\cpplus_ptz.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\wwwroot\\Images\\dahua_5mp_ir.jpg",
+      "PackagePath": "staticwebassets\\Images\\dahua_5mp_ir.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\wwwroot\\Images\\hikvision_2mp_dome.jpg",
+      "PackagePath": "staticwebassets\\Images\\hikvision_2mp_dome.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\wwwroot\\Images\\hikvision_8mp_4k.jpg",
+      "PackagePath": "staticwebassets\\Images\\hikvision_8mp_4k.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\wwwroot\\Images\\imou_wifi.jpg",
+      "PackagePath": "staticwebassets\\Images\\imou_wifi.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ASHALATHA\\source\\repos\\Securitas8\\Securitas8\\Securitas8.Shared\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.Securitas8.Shared.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.Securitas8.Shared.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.Securitas8.Shared.props",
+      "PackagePath": "build\\Securitas8.Shared.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.Securitas8.Shared.props",
+      "PackagePath": "buildMultiTargeting\\Securitas8.Shared.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.Securitas8.Shared.props",
+      "PackagePath": "buildTransitive\\Securitas8.Shared.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,29 @@
+﻿@using Securitas8.Shared.Services
+@inject LocalizationService L
+@inherits LayoutComponentBase
+
+<div class="page">
+    <div class="sidebar">
+        <NavMenu />
+    </div>
+
+    <main>
+       <Securitas8.Shared.Pages.LanguageSwitcher></Securitas8.Shared.Pages.LanguageSwitcher>
+
+        <article class="content px-4">
+            @Body
+        </article>
+    </main>
+</div>
+
+<div id="blazor-error-ui" data-nosnippet>
+    An unhandled error has occurred.
+    <a href="." class="reload">Reload</a>
+    <span class="dismiss">🗙</span>
+</div>
+@code {
+    protected override async Task OnInitializedAsync()
+    {
+        await L.LoadAsync("en"); // Default English
+    }
+}
